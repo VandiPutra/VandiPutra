@@ -12,7 +12,6 @@ I'm an aspiring developer with a passion for technology, programming, and contin
 
 - 🎓 A student passionate about technology and software development.
 - 💻 Exploring the world of Web Development.
-- 🌱 Learning HTML, CSS, JavaScript, PHP, and MySQL.
 - 🔨 Building small projects to improve my programming skills.
 - 📚 A self-taught learner who believes in consistency and practice.
 - 🎯 My goal is to become a skilled and creative software developer.
