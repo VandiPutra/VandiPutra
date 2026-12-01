@@ -27,9 +27,6 @@ I'm an aspiring developer with a passion for technology, programming, and contin
   <img src="https://raw.githubusercontent.com/VandiPutra/VandiPutra/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
 </p>
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=VandiPutra&show_icons=true&theme=tokyonight" />
-</p>
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VandiPutra&layout=compact&theme=tokyonight" />
