@@ -29,11 +29,6 @@ I'm an aspiring developer with a passion for technology, programming, and contin
 
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=VandiPutra&layout=compact&theme=tokyonight" />
-</p>
-
-
-<p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,bootstrap,php,mysql,laravel&theme=dark" />
 </p>
 
