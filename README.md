@@ -23,8 +23,16 @@ I'm an aspiring developer with a passion for technology, programming, and contin
 **Code. Learn. Build. Improve. Repeat.** 🚀
 
 
+
+<!-- GitHub Contribution Snake -->
+<h2 align="center">🐍 GitHub Contribution Snake</h2>
+
 <p align="center">
-  <img src="https://raw.githubusercontent.com/VandiPutra/VandiPutra/output/github-contribution-grid-snake.svg" alt="GitHub Contribution Snake" />
+  <img
+    src="https://raw.githubusercontent.com/VandiPutra/VandiPutra/output/github-contribution-grid-snake.svg"
+    alt="GitHub Contribution Snake"
+    width="100%"
+  />
 </p>
 
 
